@@ -22,12 +22,23 @@ There are decimals from the ASCII set: https://en.wikipedia.org/wiki/ASCII
 
 ## Network Ports
 
-8542: CityMain RPC Port   
-8543: CityMain Port   
+**MAIN:**   
+4333 (P2P)   
+4334 (RCP)   
+4335 (API)   
+4336 (WS)   
 
+**REGTEST:**   
+14333 (P2P)   
+14334 (RCP)   
+14335 (API)   
+14336 (WS)   
 
-18542: CityTest RPC Port   
-18543: CityTest Port   
+**TEST:**   
+24333 (P2P)   
+24334 (RCP)   
+24335 (API)   
+24336 (WS)   
 
 ## Coin Type
 
