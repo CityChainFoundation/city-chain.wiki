@@ -8,17 +8,23 @@ There are decimals from the ASCII set: https://en.wikipedia.org/wiki/ASCII
 0x89  // Y  
 0x23  // ETB (End of Transmission Block)  
 
+Value: 0x23898467
+
 **TEST:**   
 0x67  // C  
 0x84  // T  
 0x89  // Y  
 0x26  // SUB (Substitute)  
 
+Value: 0x26898467
+
 **REG-TEST:**   
 0x67  // C  
 0x84  // T  
 0x89  // Y  
 0x21  // NAK (Negative Acknowledgement)  
+
+Value: 0x21898467
 
 ## Network Ports
 
