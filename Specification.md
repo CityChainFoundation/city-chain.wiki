@@ -1,9 +1,24 @@
 ## Magic Number
 
-0x67  
-0x84  
-0x89   
-0x23  
+There are decimals from the ASCII set: https://en.wikipedia.org/wiki/ASCII
+
+**MAIN:**   
+0x67  // C  
+0x84  // T  
+0x89  // Y  
+0x23  // ETB (End of Transmission Block)  
+
+**TEST:**   
+0x67  // C  
+0x84  // T  
+0x89  // Y  
+0x26  // SUB (Substitute)  
+
+**REG-TEST:**   
+0x67  // C  
+0x84  // T  
+0x89  // Y  
+0x21  // NAK (Negative Acknowledgement)  
 
 ## Network Ports
 
@@ -16,7 +31,7 @@
 
 ## Coin Type
 
-4200 - https://github.com/satoshilabs/slips/blob/master/slip-0044.md
+4200 or 4535 - https://github.com/satoshilabs/slips/blob/master/slip-0044.md
 
 ## Address
 
