@@ -52,9 +52,11 @@ Value: 0x21898467
 
 ## Address
 
-PUBKEY_ADDRESS: 28 // C, list: https://en.bitcoin.it/wiki/List_of_address_prefixes   
-SCRIPT_ADDRESS: 88 //  87-88 = c.   
+PUBKEY_ADDRESS: 28 gives us C for P2PKH (Pay-To-Public-Key-Hash)   
+SCRIPT_ADDRESS: 88 gives us c for P2SH (Pay-To-Script-Hash)   
+SECRET_KEY: 237 gives us c for compressed WIF and 8 for uncompressed   
 
+list: https://en.bitcoin.it/wiki/List_of_address_prefixes   
 
 ## Genesis
 
