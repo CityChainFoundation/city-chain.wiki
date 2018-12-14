@@ -48,7 +48,7 @@ Value: 0x21898467
 
 ## Coin Type
 
-4200 or 4535 - https://github.com/satoshilabs/slips/blob/master/slip-0044.md
+1926 - https://github.com/satoshilabs/slips/blob/master/slip-0044.md
 
 ## Address
 
